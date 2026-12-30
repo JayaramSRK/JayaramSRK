@@ -20,10 +20,12 @@ I help executive teams translate strategy into measurable outcomes—aligning po
 
 | Area | Project | Focus |
 | --- | --- | --- |
+| Decision engineering | [Executive Decision Toolkit](https://github.com/JayaramSRK/executive-decision-toolkit) | Tested algorithms for portfolio scoring, Pareto, Monte Carlo, critical path, NPV, and constrained selection |
+| Portfolio governance | [Enterprise Portfolio Governance](https://github.com/JayaramSRK/enterprise-portfolio-governance) | Reusable charter, review agenda, decision log, risk/dependency, and benefits templates |
 | Portfolio intelligence | [AI Executive Dashboard](https://github.com/JayaramSRK/JayaramSRK-AI-Executive-Dashboard) | Executive signals, portfolio health, and decision support |
 | Responsible AI | [Responsible AI Operating System](https://github.com/JayaramSRK/responsible-ai-operating-system) | Use-case intake, accountable ownership, proportionate controls, and outcome measures |
 | Value-stream intelligence | [Enterprise Value Stream Observatory](https://github.com/JayaramSRK/enterprise-value-stream-observatory) | Decision patterns for flow, risk, investment, and realized value |
-| Decision methods | [Interactive decision methods lab](https://jayaramsrk.github.io/decision-lab.html) | Weighted scoring, Pareto analysis, scenario valuation, Monte Carlo risk, critical-path scheduling, and budget optimization; synthetic inputs only |
+| Decision methods | [Interactive decision methods lab](https://jayaramsrk.github.io/decision-lab.html) | Six interactive methods with synthetic inputs and visible assumptions |
 | Transformation practice | [Portfolio website](https://jayaramsrk.github.io/) | Program leadership, value-stream management, and enterprise delivery |
 
 ## Current focus
