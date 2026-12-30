@@ -1,6 +1,6 @@
 <div align="center">
 
-# Jayaram S
+# jayaramsrk
 
 ### Executive Program & Portfolio Leader · Enterprise Transformation · Responsible AI
 
