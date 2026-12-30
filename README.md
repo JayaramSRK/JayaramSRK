@@ -22,11 +22,14 @@ I focus on connecting strategic intent to delivery choices, accountable governan
 | Area | Project | Focus |
 | --- | --- | --- |
 | Portfolio and transformation | [Portfolio site](https://jayaramsrk.github.io/) | Methods and explicitly illustrative case-study patterns |
+| Learning and credentials | [Learning portfolio](https://jayaramsrk.github.io/knowledge.html) | Completed learning grouped by capability, issuer, and learning type |
 | Decision design | [Executive dashboard](https://github.com/JayaramSRK/JayaramSRK-AI-Executive-Dashboard) | Static demonstration of executive views; sample values are not live data |
 | Value-stream management | [Enterprise Value Stream Observatory](https://github.com/JayaramSRK/enterprise-value-stream-observatory) | Starter metric definitions and review practices |
 | Responsible AI | [Responsible AI Operating System](https://github.com/JayaramSRK/responsible-ai-operating-system) | Intake, accountability, and control-pattern starters |
 
 The governance mesh is a separate private prototype. Its prompt checks are heuristic examples, and its generation response is a placeholder—not a production provider integration or a complete security control.
+
+The learning page lists completed items as supplied by the profile owner, distinguishing courses, introductory learning, simulations, training, accreditations, and credentials. Its business-impact and ROI measures are proposed lenses, not claims of realized outcomes.
 
 ## Decision methods
 
