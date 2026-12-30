@@ -2,20 +2,19 @@
 
 # Jayaram S
 
-### Program & Portfolio Leader · Enterprise Transformation · Responsible AI
+### Executive Program & Portfolio Leader · Enterprise Transformation · Responsible AI
 
-I help leadership teams turn complex transformation portfolios into measurable business value through clear strategy, strong governance, and disciplined execution.
+I help executive teams translate strategy into measurable outcomes—aligning portfolio investment, governance, and senior program delivery while keeping benefits, risk, and adoption visible.
 
 [Portfolio](https://jayaramsrk.github.io/) · [Executive dashboard](https://jayaramsrk.github.io/JayaramSRK-AI-Executive-Dashboard/) · [Decision methods lab](https://jayaramsrk.github.io/decision-lab.html)
 
 </div>
 
-## What I work on
+## Leadership focus
 
-- **Portfolio leadership:** strategy-to-execution alignment, investment choices, dependency management, and outcome tracking
-- **Enterprise transformation:** operating-model change, value-stream improvement, delivery governance, and executive reporting
-- **Responsible AI:** practical governance patterns for secure, transparent, and outcome-focused generative AI adoption
-- **Decision intelligence:** turning delivery, risk, and value signals into concise leadership decisions
+- **Executive portfolio leadership:** prioritize investment, align strategy to execution, manage dependencies, and make value realization visible
+- **Senior program delivery:** establish decision cadence, governance, risk controls, stakeholder alignment, and adoption measures
+- **Responsible AI and decision intelligence:** apply accountable ownership, proportionate controls, transparent assumptions, and human oversight
 
 ## Selected projects and practice
 
@@ -39,7 +38,7 @@ I help leadership teams turn complex transformation portfolios into measurable b
 
 ## Open to
 
-Thoughtful collaboration on enterprise transformation, portfolio operating models, responsible AI, delivery intelligence, and reusable leadership practices.
+Conversations about executive program and portfolio leadership, transformation director and senior program manager opportunities, responsible AI governance, and decision intelligence.
 
 <div align="center">
 
