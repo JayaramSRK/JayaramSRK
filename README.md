@@ -23,7 +23,7 @@ I help executive teams translate strategy into measurable outcomes—aligning po
 | Portfolio intelligence | [AI Executive Dashboard](https://github.com/JayaramSRK/JayaramSRK-AI-Executive-Dashboard) | Executive signals, portfolio health, and decision support |
 | Responsible AI | [Responsible AI Operating System](https://github.com/JayaramSRK/responsible-ai-operating-system) | Use-case intake, accountable ownership, proportionate controls, and outcome measures |
 | Value-stream intelligence | [Enterprise Value Stream Observatory](https://github.com/JayaramSRK/enterprise-value-stream-observatory) | Decision patterns for flow, risk, investment, and realized value |
-| Decision methods | [Interactive decision methods lab](https://jayaramsrk.github.io/decision-lab.html) | Weighted prioritization, scenario valuation, risk simulation, and budget optimization using synthetic inputs |
+| Decision methods | [Interactive decision methods lab](https://jayaramsrk.github.io/decision-lab.html) | Weighted scoring, Pareto analysis, scenario valuation, Monte Carlo risk, critical-path scheduling, and budget optimization; synthetic inputs only |
 | Transformation practice | [Portfolio website](https://jayaramsrk.github.io/) | Program leadership, value-stream management, and enterprise delivery |
 
 ## Current focus
