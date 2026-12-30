@@ -2,45 +2,48 @@
 
 # Jayaram S
 
-### Program & Portfolio Leader · Enterprise Transformation · Responsible AI
+### Program & Portfolio Leadership · Enterprise Transformation · Responsible AI
 
-I help leadership teams turn complex transformation portfolios into measurable business value through clear strategy, strong governance, and disciplined execution.
+I focus on connecting strategic intent to delivery choices, accountable governance, and measurable outcomes. This profile brings together a portfolio site and small, evolving reference projects—not claims of client delivery or production deployments.
 
-[Portfolio](https://jayaramsrk.github.io/) · [Executive dashboard](https://jayaramsrk.github.io/JayaramSRK-AI-Executive-Dashboard/)
+[Portfolio](https://jayaramsrk.github.io/) · [Executive dashboard demo](https://jayaramsrk.github.io/JayaramSRK-AI-Executive-Dashboard/) · [Repositories](https://github.com/JayaramSRK?tab=repositories)
 
 </div>
 
-## What I work on
+## Focus areas
 
-- **Portfolio leadership:** strategy-to-execution alignment, investment choices, dependency management, and outcome tracking
-- **Enterprise transformation:** operating-model change, value-stream improvement, delivery governance, and executive reporting
-- **Responsible AI:** practical governance patterns for secure, transparent, and outcome-focused generative AI adoption
-- **Decision intelligence:** turning delivery, risk, and value signals into concise leadership decisions
+- **Portfolio leadership:** strategic alignment, investment choices, dependencies, and benefits ownership
+- **Enterprise transformation:** operating-model change, value-stream flow, governance, and adoption
+- **Responsible AI:** accountable ownership, proportionate controls, evaluation, and monitoring
+- **Decision intelligence:** making assumptions, evidence quality, risk, and trade-offs visible
 
-## Selected work
+## Selected work and status
 
 | Area | Project | Focus |
 | --- | --- | --- |
-| Portfolio intelligence | [AI Executive Dashboard](https://github.com/JayaramSRK/JayaramSRK-AI-Executive-Dashboard) | Executive signals, portfolio health, and decision support |
-| Transformation practice | [Transformation portfolio](https://jayaramsrk.github.io/) | Program leadership, value-stream management, and enterprise delivery |
-| Applied research | [GitHub projects](https://github.com/JayaramSRK?tab=projects) | Active experiments, playbooks, and reusable operating patterns |
+| Portfolio and transformation | [Portfolio site](https://jayaramsrk.github.io/) | Methods and explicitly illustrative case-study patterns |
+| Decision design | [Executive dashboard](https://github.com/JayaramSRK/JayaramSRK-AI-Executive-Dashboard) | Static demonstration of executive views; sample values are not live data |
+| Value-stream management | [Enterprise Value Stream Observatory](https://github.com/JayaramSRK/enterprise-value-stream-observatory) | Starter metric definitions and review practices |
+| Responsible AI | [Responsible AI Operating System](https://github.com/JayaramSRK/responsible-ai-operating-system) | Intake, accountability, and control-pattern starters |
 
-## Current focus
+The governance mesh is a separate private prototype. Its prompt checks are heuristic examples, and its generation response is a placeholder—not a production provider integration or a complete security control.
 
-- Building lightweight systems that connect **strategy, delivery, risk, and realized value**
-- Designing **human-centered AI governance** that enables adoption without compromising trust
-- Publishing practical reference architectures, operating playbooks, and executive-ready insights
+## Decision methods
 
-## How I operate
+Use the method that fits the evidence and decision:
+
+- **Pareto analysis** to prioritize recurring, well-classified causes—not to claim root cause.
+- **Sensitivity and scenario analysis** to show which assumptions could change a recommendation.
+- **Monte Carlo simulation** only when input ranges and distributions are defensible; show assumptions and tail risk.
+- **Bayesian updating** when new, relevant evidence should change a prior estimate; document the prior and likelihood.
+- **Flow measures** such as lead time, throughput, and work in progress to locate queues before proposing changes.
+
+Quantum computing is not presented as a shortcut for ordinary portfolio decisions; use conventional, explainable methods unless a specific optimization problem and measurable quantum advantage are demonstrated.
+
+## Working principles
 
 **Clarity over ceremony · Outcomes over activity · Evidence over assumptions · Guardrails that enable progress**
 
-## Open to
+## Evidence standard
 
-Thoughtful collaboration on enterprise transformation, portfolio operating models, responsible AI, delivery intelligence, and reusable leadership practices.
-
-<div align="center">
-
-### Build the system. Govern the risk. Realize the value.
-
-</div>
+Examples and dashboards are labeled as demonstrations where applicable. Replace them with verified, permissioned evidence before presenting them as actual work. Do not infer credentials, client relationships, production use, or business results from a prototype.
