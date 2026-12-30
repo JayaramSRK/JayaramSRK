@@ -17,13 +17,14 @@ I help leadership teams turn complex transformation portfolios into measurable b
 - **Responsible AI:** practical governance patterns for secure, transparent, and outcome-focused generative AI adoption
 - **Decision intelligence:** turning delivery, risk, and value signals into concise leadership decisions
 
-## Selected work
+## Selected projects and practice
 
 | Area | Project | Focus |
 | --- | --- | --- |
 | Portfolio intelligence | [AI Executive Dashboard](https://github.com/JayaramSRK/JayaramSRK-AI-Executive-Dashboard) | Executive signals, portfolio health, and decision support |
-| Transformation practice | [Transformation portfolio](https://jayaramsrk.github.io/) | Program leadership, value-stream management, and enterprise delivery |
-| Applied research | [GitHub projects](https://github.com/JayaramSRK?tab=projects) | Active experiments, playbooks, and reusable operating patterns |
+| Responsible AI | [Responsible AI Operating System](https://github.com/JayaramSRK/responsible-ai-operating-system) | Use-case intake, accountable ownership, proportionate controls, and outcome measures |
+| Value-stream intelligence | [Enterprise Value Stream Observatory](https://github.com/JayaramSRK/enterprise-value-stream-observatory) | Decision patterns for flow, risk, investment, and realized value |
+| Transformation practice | [Portfolio website](https://jayaramsrk.github.io/) | Program leadership, value-stream management, and enterprise delivery |
 
 ## Current focus
 
